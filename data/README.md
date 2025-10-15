@@ -1,0 +1,1 @@
+Place ghana_data.csv here. This repo ignores CSVs by default to keep it small.
