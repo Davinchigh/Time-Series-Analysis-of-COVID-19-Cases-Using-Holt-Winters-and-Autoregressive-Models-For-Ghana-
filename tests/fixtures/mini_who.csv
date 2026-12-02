@@ -1,0 +1,11 @@
+Date_reported,Country_code,Country,WHO_region,New_cases,Cumulative_cases,New_deaths,Cumulative_deaths
+2023-01-02,GH,Ghana,AFR,5,5,0,0
+2023-01-03,GH,Ghana,AFR,,5,,0
+2023-01-04,GH,Ghana,AFR,3,8,1,1
+2023-01-05,GH,Ghana,AFR,,8,,1
+2023-01-08,GH,Ghana,AFR,2,10,0,1
+2023-01-09,GH,Ghana,AFR,4,14,0,1
+2023-01-10,GH,Ghana,AFR,1,15,0,1
+2023-01-02,NG,Nigeria,AFR,99,99,0,0
+2023-01-09,NG,Nigeria,AFR,99,198,0,0
+2023-01-06,GH,Ghana,AFR,0,8,0,1

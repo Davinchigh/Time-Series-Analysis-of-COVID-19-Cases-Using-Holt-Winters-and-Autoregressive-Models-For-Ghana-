@@ -1,30 +1,9 @@
-# Virtual environments
 .venv/
-venv/
-env/
-.env
-
-# Byte-compiled / cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# VS Code settings
-.vscode/
-
-# Jupyter
 .ipynb_checkpoints/
-
-# OS junk
+.vscode/
 .DS_Store
 Thumbs.db
-
-# Models & pickles (large, machine-specific)
-models/
-
-# Data (keep local by default; remove this if you want data on GitHub)
-data/*.csv
-!data/README.md
-
-# Optional: comment out these if you want figures in the repo
-# images/
+.env

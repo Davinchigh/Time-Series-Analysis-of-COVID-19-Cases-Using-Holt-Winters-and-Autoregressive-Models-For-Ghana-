@@ -1,0 +1,16 @@
+model,scope,n_folds,n_points,MAE,RMSE,MAPE_nonzero_pct,PI95_coverage_pct
+Naive (last week),all,63,252,113.357,539.938,121.174,96.825
+Naive (last week),wave (to 2022-12),13,52,515.827,1187.929,148.235,92.308
+Naive (last week),post-wave (2023+),50,200,8.715,20.638,110.167,98.000
+Holt-Winters (level),all,63,252,109.086,538.253,124.700,95.238
+Holt-Winters (level),wave (to 2022-12),13,52,499.173,1184.451,146.703,92.308
+Holt-Winters (level),post-wave (2023+),50,200,7.664,16.788,115.749,96.000
+Holt-Winters (damped trend),all,63,252,636.448,5642.797,166.788,94.048
+Holt-Winters (damped trend),wave (to 2022-12),13,52,3054.840,12422.001,291.346,88.462
+Holt-Winters (damped trend),post-wave (2023+),50,200,7.665,16.725,116.121,95.500
+Holt-Winters (damped trend + annual season),all,63,252,119.778,662.011,133.317,92.857
+Holt-Winters (damped trend + annual season),wave (to 2022-12),13,52,548.814,1456.941,159.868,88.462
+Holt-Winters (damped trend + annual season),post-wave (2023+),50,200,8.228,17.605,122.516,94.000
+AutoReg (AIC lag),all,63,252,256.427,1530.355,194.483,92.857
+AutoReg (AIC lag),wave (to 2022-12),13,52,1208.506,3368.737,315.283,80.769
+AutoReg (AIC lag),post-wave (2023+),50,200,8.887,18.000,145.344,96.000
